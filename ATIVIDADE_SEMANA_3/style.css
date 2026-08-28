@@ -1,14 +1,77 @@
-#fotoP{
-    display:inline;
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: rgb(34, 34, 34);
 }
-
+ 
 header{
     background-color: rgb(22, 22, 22);
-    color:white;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px;
 }
-
-.cabecalho{
-    padding-left:500px;
+ 
+#fotoP{
+    display: inline;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
 }
-
-
+ 
+.cabecalho h1{
+    margin: 0 0 4px 0;
+}
+ 
+.cabecalho p{
+    margin: 2px 0;
+}
+ 
+.cabecalho .contato{
+    font-size: 14px;
+    color: rgb(204, 204, 204);
+}
+ 
+main{
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+ 
+.bloco{
+    margin-bottom: 30px;
+}
+ 
+.bloco h2{
+    border-bottom: 2px solid rgb(22, 22, 22);
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+ 
+.bloco ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+ 
+.bloco li{
+    margin-bottom: 12px;
+}
+ 
+.skills li{
+    display: inline;
+    margin: 5px;
+    border: 1px solid black;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+ 
+footer{
+    background-color: rgb(22, 22, 22);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
