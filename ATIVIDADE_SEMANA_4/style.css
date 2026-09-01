@@ -6,14 +6,18 @@
     
 
 }
-li{
+#topo{
     
     display: inline;
-    margin: 10px;
+    margin: 10px auto;
     border: 1px solid;
     padding:4px;
     border-color: black;
     border-radius:10px;
+}
+.principal{
+    display:flex;
+    gap:20px;
 }
 h1{
     padding-left:600px;
@@ -30,3 +34,17 @@ h1{
     display:inline-block;
     padding: 0 20px;
 }
+aside{
+    margin:0px auto;
+    float:right;
+}
+
+
+footer{
+    background-color:rgb(204, 204, 204);
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+
