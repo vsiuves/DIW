@@ -2,7 +2,7 @@
     background-color:rgb(204, 204, 204);
     padding:3px;
     padding-left:850px;
-    border-radius:10px;
+    
     
 
 }
@@ -45,6 +45,18 @@ footer{
     text-align: center;
     padding: 12px;
     margin-top: 30px;
+}
+
+li{
+    display:block;
+    padding-bottom: 10px;
+
+}
+
+aside{
+    background-color:rgb(204, 204, 204);
+    padding-right: 105px;
+    
 }
 
 
